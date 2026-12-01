@@ -1,7 +1,7 @@
 ---
 name: omakase-skill-judge
 description: >
-  INTERNAL ONLY — Critics specialist under omakase-critic. Never user-invokable; only omakase-critic delegates via Task. Audits SKILL.md packages and skill-shaped personas with an 8-dimension scored rubric, knowledge-delta scan, and report-only verdicts for imports and meta-quality.
+  INTERNAL ONLY: Critics specialist under omakase-critic. Never user-invokable; only omakase-critic delegates via Task. Audits SKILL.md packages and skill-shaped personas with an 8-dimension scored rubric, knowledge-delta scan, and report-only verdicts for imports and meta-quality.
 prompt_mode: full
 model: inherit
 permission_mode: plan

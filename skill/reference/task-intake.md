@@ -1,12 +1,12 @@
-# Task intake — turn a goal into a clear brief
+# Task intake: turn a goal into a clear brief
 
 Users state goals in plain language ("add rate limiting", "fix the CI flake"). They should not need to know internal jargon. Leads set up the work.
 
 ## Why intake exists
 
-Turn a vague ask into a short **Task brief** the human can skim once, then prove the work with real checks — not by asking them to re-read every diff.
+Turn a vague ask into a short **Task brief** the human can skim once, then prove the work with real checks, not by asking them to re-read every diff.
 
-**Read first:** `.omakaseagent/taste.md`, `decisions.md`. Ambiguous goals: run **`reference/fog-of-war.md`** before the brief — built-in, not a slash command.
+**Read first:** `.omakaseagent/taste.md`, `decisions.md`. Ambiguous goals: run **`reference/fog-of-war.md`** before the brief: built-in, not a slash command.
 
 ## If memory is missing
 
@@ -14,13 +14,13 @@ On first significant task without `.omakaseagent/`:
 
 1. Prefer CLI: `npx omakaseagent init`.  
 2. Or seed minimal memory per `reference/init.md`.  
-3. Do not block trivial fixes (typo in README) on full init — still cite memory if present.
+3. Do not block trivial fixes (typo in README) on full init: still cite memory if present.
 
-## Intake protocol (Engineer — start of non-trivial work)
+## Intake protocol (Engineer: start of non-trivial work)
 
 ### 0. Fog check (when ambiguous)
 
-If the ask is underspecified, taste-heavy, or reference-driven — run the quadrant walk in **`reference/fog-of-war.md`** first. Deliver the four-quadrant map, then draft the brief from it. Skip when the ask is clear.
+If the ask is underspecified, taste-heavy, or reference-driven, run the quadrant walk in **`reference/fog-of-war.md`** first. Deliver the four-quadrant map, then draft the brief from it. Skip when the ask is clear.
 
 ### 1. Infer from the request (do not interrogate)
 

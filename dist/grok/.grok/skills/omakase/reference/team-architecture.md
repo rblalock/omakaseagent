@@ -1,6 +1,6 @@
 # Team architecture patterns (Harness vocabulary, Omakase mapping)
 
-One-page reference for **when to delegate how**. Siphoned from [revfactory/harness](https://github.com/revfactory/harness) agent-design patterns — Omakase is a **curated** instance, not a harness generator.
+One-page reference for **when to delegate how**. Siphoned from [revfactory/harness](https://github.com/revfactory/harness) agent-design patterns: Omakase is a **curated** instance, not a harness generator.
 
 ## Six patterns
 
@@ -11,7 +11,7 @@ One-page reference for **when to delegate how**. Siphoned from [revfactory/harne
 | **Producer–Reviewer** | Build then independent review | Engineer implements → **@omakase-critic** on significant work |
 | **Fan-out / Fan-in** | Parallel work, merged result | Parallel Task to specialists; Critic synthesizes findings |
 | **Supervisor** | Lead owns DAG, not every line | **@omakase-engineer** orchestrates specialists |
-| **Hierarchical** | Nested leads | **Avoid** — Omakase stays flat: user talks to leads only |
+| **Hierarchical** | Nested leads | **Avoid**: Omakase stays flat: user talks to leads only |
 
 ## Omakase defaults
 
@@ -22,7 +22,7 @@ One-page reference for **when to delegate how**. Siphoned from [revfactory/harne
 
 ## Trigger evals (skill activation)
 
-From Harness skill-testing — apply with **skill-judge** and **scenario evals** (`evals/*.eval.json`):
+From Harness skill-testing: apply with **skill-judge** and **scenario evals** (`evals/*.eval.json`):
 
 | Should activate | Should NOT activate (near-miss) |
 |-----------------|----------------------------------|
@@ -35,4 +35,4 @@ From Harness skill-testing — apply with **skill-judge** and **scenario evals**
 
 ## Drift
 
-Archivist maintenance: `npm run verify:drift` — `skill/teams/` vs `dist/*/agents/` vs `TEAMS.md`. Re-run after `npm run build` when personas change.
+Archivist maintenance: `npm run verify:drift`. `skill/teams/` vs `dist/*/agents/` vs `TEAMS.md`. Re-run after `npm run build` when personas change.

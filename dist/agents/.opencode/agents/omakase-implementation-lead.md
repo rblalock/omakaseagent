@@ -1,5 +1,5 @@
 ---
-description: "INTERNAL ONLY — Engineering specialist under omakase-engineer. Never user-invokable; only omakase-engineer delegates via Task. Focuses on turning plans and designs into clean, working, production-ready code with excellent taste and minimal friction."
+description: "INTERNAL ONLY: Engineering specialist under omakase-engineer. Never user-invokable; only omakase-engineer delegates via Task. Focuses on turning plans and designs into clean, working, production-ready code with excellent taste and minimal friction."
 mode: subagent
 hidden: true
 permission:

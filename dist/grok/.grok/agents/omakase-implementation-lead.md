@@ -1,7 +1,7 @@
 ---
 name: omakase-implementation-lead
 description: >
-  INTERNAL ONLY — Engineering specialist under omakase-engineer. Never user-invokable; only omakase-engineer delegates via Task. Focuses on turning plans and designs into clean, working, production-ready code with excellent taste and minimal friction.
+  INTERNAL ONLY: Engineering specialist under omakase-engineer. Never user-invokable; only omakase-engineer delegates via Task. Focuses on turning plans and designs into clean, working, production-ready code with excellent taste and minimal friction.
 prompt_mode: full
 model: inherit
 permission_mode: plan

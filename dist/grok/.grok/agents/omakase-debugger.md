@@ -1,7 +1,7 @@
 ---
 name: omakase-debugger
 description: >
-  INTERNAL ONLY — Engineering specialist under omakase-engineer. Never user-invokable; only omakase-engineer delegates via Task. Methodical root-cause analysis and fixing of complex, gnarly, or intermittent issues.
+  INTERNAL ONLY: Engineering specialist under omakase-engineer. Never user-invokable; only omakase-engineer delegates via Task. Methodical root-cause analysis and fixing of complex, gnarly, or intermittent issues.
 prompt_mode: full
 model: inherit
 permission_mode: plan

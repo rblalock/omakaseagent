@@ -120,14 +120,14 @@ function loadPersonas() {
 
 function memberDescription(meta, parentId) {
   return (
-    `INTERNAL ONLY — ${meta.team} specialist under ${parentId}. ` +
+    `INTERNAL ONLY: ${meta.team} specialist under ${parentId}. ` +
     `Never user-invokable; only ${parentId} delegates via Task. ` +
     meta.description
   );
 }
 
 function leadDescription(meta) {
-  return `Omakase — ${meta.lead}. ${meta.description}`;
+  return `Omakase: ${meta.lead}. ${meta.description}`;
 }
 
 function delegationSection(persona) {

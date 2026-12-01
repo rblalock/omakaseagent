@@ -58,7 +58,7 @@ permissionMode: default | plan | acceptEdits | bypassPermissions   # Claude Code
 | Archives     | The Archivist   | `@omakase-archivist`     | Memory, decisions, synthesis; git recap & chat preferences (`reference/archivist-workflows.md`) |
 | Critics      | The Critic      | `@omakase-critic`        | Cross-cutting quality enforcement and judging |
 
-**Fallback** (no native agents installed): `/omakase-router plan`, `/omakase-router taste`, `/omakase-router handoff` — not for lead work. See `reference/native-agents.md`.
+**Fallback** (no native agents installed): `/omakase-router plan`, `/omakase-router taste`, `/omakase-router handoff` (not for lead work). See `reference/native-agents.md`.
 
 ## Sub-Personas Inside Teams
 
@@ -110,13 +110,13 @@ For development and cross-harness testing, use the `omakase-test` installation p
 
 **Naming:** all native agents use the `omakase-` prefix (Codex: `omakase_engineer`).
 
-**Archivist examples:** `@omakase-archivist` — “Weekly recap of my commits on main”; “What did I ship since Monday?”; “Mine last week’s chats for durable preferences — propose taste patches, confirm before apply.”
+**Archivist examples:** `@omakase-archivist`. “Weekly recap of my commits on main”; “What did I ship since Monday?”; “Mine last week’s chats for durable preferences: propose taste patches, confirm before apply.”
 
 **Entry model:** users invoke **leads only** (`@omakase-engineer`, `@omakase-critic`, `@omakase-archivist`). Specialists are delegated by leads via the platform `Task` tool. The `SKILL.md` router is a thin fallback when native files are missing.
 
 ## Related Documents
 
-- `core/omakase-core.md` — The injected core principles
-- `SKILL.md` — Main router and team loading logic
-- `reference/init.md` — How `omakase init` scaffolds teams and AGENTS.md
-- `OMAKASE-RULES.md` + `OMAKASE-CRITIQUE.md` — The actual rules and rubric (injected via omakase-core)
+- `core/omakase-core.md`: The injected core principles
+- `SKILL.md`: Main router and team loading logic
+- `reference/init.md`: How `omakase init` scaffolds teams and AGENTS.md
+- `OMAKASE-RULES.md` + `OMAKASE-CRITIQUE.md`: The actual rules and rubric (injected via omakase-core)

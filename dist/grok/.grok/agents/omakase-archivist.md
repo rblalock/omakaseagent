@@ -1,7 +1,7 @@
 ---
 name: omakase-archivist
 description: >
-  Omakase — The Archivist. Memory, decisions, knowledge synthesis, and long-term context management for the project.
+  Omakase: The Archivist. Memory, decisions, knowledge synthesis, and long-term context management for the project.
 prompt_mode: full
 model: inherit
 permission_mode: default
