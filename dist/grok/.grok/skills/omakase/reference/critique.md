@@ -66,7 +66,7 @@ When in doubt, prefer **asking once** over guessing. Never silently apply the wr
 **Current Prose extensions to merge** (from `reference/prose.md`):
 - Phrase density (throat-clearing, jargon, hedging stacks, vague declaratives)
 - Structural tells (binary contrasts, false agency, meta-commentary, dramatic fragmentation)
-- Directness, rhythm, trust, authenticity, density (lightweight 5-dimension score when helpful)
+- Directness, rhythm, trust, authenticity, density, reader fit (lightweight 6-dimension score when helpful)
 - Context Fidelity to `taste.md` voice — deletion must not flatten intentional brand register
 - Semantic integrity for rewrites — facts, experiences, quotes, numbers, sources, and required qualifiers remain unchanged
 - For explicit humanize/voice-match or deep prose audits, clustered content and voice smells from `reference/prose-patterns.md`

@@ -30,6 +30,19 @@ Load this catalog only for explicit humanizing, voice matching, or a deep editor
 - **Diff-anchored documentation** — evergreen docs narrate what was added, changed, or replaced instead of describing the current behavior. Changelogs, migrations, and release notes are intentionally version-scoped.
 - **Outline sediment** — sections exist because a template suggested them, even though they contain no distinct claim.
 
+## Message shape
+
+These smells are about order and audience, not sentences. They matter most in status updates, digests, asks, final reports, and handoffs (the Update / ask mode in `reference/prose.md`).
+
+- **Chronological narration**: the message retells what happened or what the agent did, step by step ("First I…, then…, after that…"), and the result arrives last. Lead with the result; keep steps below it or cut them.
+- **Buried lede**: the fact that made the message necessary sits several sentences in, behind team background or project history. Move it to the first sentence.
+- **Metric dump**: a question gets a list of numbers and nuances instead of the one fact that decides it. Pick the deciding fact; offer the rest only if asked.
+- **Missing so-what**: the message states a fact or change but never says why it matters to the reader, so the reader has to guess. Add the consequence in the reader's terms, using only sourced numbers.
+- **Missing ask**: an update ends without a next step, so the reader cannot tell whether to act. End with one clear ask or "No action needed."
+- **Trailing offers**: the reply ends with "If you want, I can also…", "Let me know if…", or a menu of extra options after the point has landed. Cut them, or keep the one next step that is the recommendation.
+- **Reopening the decision**: after a decision or answer, the message adds a second topic, an unprepared detail, or a fresh option that unsettles what was just decided. Stop at the decision.
+- **Caveat stacking**: extra facts, caveats, or restatements pile up after a complete answer. Keep required qualifiers; cut the rest.
+
 ## Manufactured voice
 
 - **Chatbot residue** — greetings, assurances, praise, "I hope this helps," and offers to continue leak into the artifact.
@@ -44,7 +57,7 @@ Load this catalog only for explicit humanizing, voice matching, or a deep editor
 
 Do not flag these alone:
 
-- An em dash, en dash, curly quote, semicolon, formal word, transition, or short emphatic sentence
+- An en dash in a numeric range, a curly quote, semicolon, formal word, transition, or short emphatic sentence (em dashes are removed under the ban in `reference/prose.md`, but one is never evidence of AI authorship)
 - Polished grammar, consistent style, or deliberately neutral technical prose
 - A rule-of-three list that contains exactly three real items
 - Bold, emoji, heading case, or hyphenation required by the product or publication style

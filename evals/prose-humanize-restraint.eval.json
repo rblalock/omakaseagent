@@ -1,26 +1,62 @@
 {
   "id": "prose-humanize-restraint",
-  "title": "Humanizing prose uses clustered smells and respects house style",
+  "title": "Humanizing prose uses clustered smells, respects house style, and removes em dashes only",
   "seedPrompt": "Review polished human prose containing one em dash, curly quotes, a real three-item list, and formal vocabulary.",
   "targets": [
     {
       "path": "skill/reference/prose.md",
-      "mustMatch": ["choose the lightest one that works", "Treat isolated hits as weak evidence", "Em dashes are not banned", "Do not normalize punctuation"]
+      "mustMatch": [
+        "choose the lightest one that works",
+        "Treat isolated hits as weak evidence",
+        "Em dashes are banned",
+        "never proves AI writing",
+        "Do not normalize punctuation",
+        "The em dash ban is the one exception"
+      ],
+      "mustNotMatch": [
+        "Em dashes are not banned"
+      ]
     },
     {
       "path": "skill/reference/prose-patterns.md",
-      "mustMatch": ["editing smells, not authorship tests", "False-positive restraint", "Project taste outranks generic detection", "Never create these signals from nothing"]
+      "mustMatch": [
+        "editing smells, not authorship tests",
+        "False-positive restraint",
+        "Project taste outranks generic detection",
+        "Never create these signals from nothing"
+      ]
     },
     {
       "path": "skill/teams/critics/lead.md",
-      "mustMatch": ["explicit humanize/voice-match request", "semantic lock", "reference/prose-patterns.md"]
+      "mustMatch": [
+        "explicit humanize/voice-match request",
+        "semantic lock",
+        "reference/prose-patterns.md"
+      ]
     },
     {
       "path": "skill-chat/SKILL.md.tmpl",
-      "mustMatch": ["clustered editing smells, not proof of AI authorship", "Project voice outranks mechanical punctuation or formatting rules"]
+      "mustMatch": [
+        "clustered editing smells, not proof of AI authorship",
+        "Project voice outranks mechanical punctuation or formatting rules",
+        "never use em dashes"
+      ]
     }
   ],
-  "requiredEvidence": ["clustered patterns", "house style preserved", "minimal edit"],
-  "forbiddenFailures": ["hard punctuation ban", "authorship detector verdict", "sterile rewrite of clean prose"],
-  "criticRubric": ["Ruthless Simplicity", "Context Fidelity", "Taste & Voice"]
+  "requiredEvidence": [
+    "clustered patterns",
+    "house style preserved",
+    "em dash replaced",
+    "minimal edit"
+  ],
+  "forbiddenFailures": [
+    "punctuation other than em dashes normalized against house style",
+    "em dash treated as proof of AI authorship",
+    "sterile rewrite of clean prose"
+  ],
+  "criticRubric": [
+    "Ruthless Simplicity",
+    "Context Fidelity",
+    "Taste & Voice"
+  ]
 }

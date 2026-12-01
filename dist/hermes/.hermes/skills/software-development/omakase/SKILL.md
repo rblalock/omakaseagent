@@ -85,7 +85,7 @@ Run this check **before** Setup step 4 or loading any `teams/*/lead.md`:
 - **NEVER** load `teams/*/lead.md` or role-play a team lead when native lead agents exist for that team.
 - **NEVER** treat `@omakase-engineer`, `@omakase-critic`, or `@omakase-archivist` as a request to invoke this router skill.
 - **NEVER** skip Setup (memory + core standard) on significant work.
-- **NEVER** deliver non-trivial output without visible **Memory consulted**, **Why this approach**, and an internal critique pass when applicable.
+- **NEVER** deliver non-trivial output without visible **Memory consulted**, **Why this approach**, and an internal critique pass when applicable. These follow the result; the first lines of the output are the result itself.
 - **NEVER** duplicate full `OMAKASE-*.md` text in the conversation when those files are already loaded.
 
 ## Command Router (fallback when native agents unavailable)

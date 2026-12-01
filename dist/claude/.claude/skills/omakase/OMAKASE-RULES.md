@@ -6,7 +6,7 @@
 
 3. **Zero Slop Policy** — Every major output is reviewed by a critique agent using a strict rubric. It must pass before being delivered.
 
-4. **Explain Your Taste** — Every non-trivial output must include a short “Why this approach” section showing senior-level reasoning.
+4. **Explain Your Taste** — Every non-trivial output must include a short “Why this approach” section showing senior-level reasoning. It comes after the result, never before it.
 
 5. **Persistent Taste Memory** — The system maintains `.omakaseagent/taste.md` (project-specific taste + rejections) and `decisions.md` (key choices with Context/Decision/Why/Revisit if) at project root. These are sacred files that the Omakase skill **must read on every significant task** (see SKILL.md Setup). All agents cite specific entries in "Memory consulted" notes and "Why this approach" sections. Weak or absent memory is a Context Fidelity failure.
 
@@ -22,4 +22,4 @@
 
 11. **Proactive Quality** — Agents should proactively flag potential issues or suggest meaningful improvements.
 
-12. **Audit Trail** — Every major change includes a brief log of what was changed and why.
+12. **Audit Trail** — Every major change includes a brief log of what was changed and why, placed after the result or linked from it.

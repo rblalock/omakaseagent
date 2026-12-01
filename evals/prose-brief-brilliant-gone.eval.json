@@ -1,0 +1,96 @@
+{
+  "id": "prose-brief-brilliant-gone",
+  "title": "Status updates, digests, asks, and handoffs lead with what changed, why it matters, and what is needed, then stop",
+  "seedPrompt": "Write a status update for the founder after fixing two failing tests. You ran the suite, found a stale fixture and an off-by-one, fixed both, and all tests pass.",
+  "targets": [
+    {
+      "path": "skill/reference/prose.md",
+      "mustMatch": [
+        "\\*\\*Update / ask\\*\\*",
+        "## Update / ask mode: brief, brilliant, gone",
+        "What changed\\?",
+        "Why does it matter to the reader\\?",
+        "What do you need from the reader\\?",
+        "One-fact answers",
+        "Brilliance per word, not fewest words",
+        "There is no numeric cap",
+        "stop when the decision is made",
+        "I don't know, I'll follow up",
+        "Each bullet carries its own so-what and its need",
+        "Semantic lock still governs",
+        "Yue Zhao",
+        "\\*\\*Answer first\\.\\*\\*",
+        "\\*\\*Report results, not the journey\\.\\*\\*",
+        "\\*\\*Stop when the point lands\\.\\*\\*",
+        "Reader fit"
+      ]
+    },
+    {
+      "path": "skill/reference/prose-patterns.md",
+      "mustMatch": [
+        "## Message shape",
+        "\\*\\*Chronological narration\\*\\*",
+        "\\*\\*Metric dump\\*\\*",
+        "\\*\\*Missing so-what\\*\\*",
+        "\\*\\*Trailing offers\\*\\*",
+        "\\*\\*Missing ask\\*\\*"
+      ]
+    },
+    {
+      "path": "skill/reference/handoff.md",
+      "mustMatch": [
+        "## Top block \\(first three lines\\)",
+        "\\*\\*What changed\\*\\*",
+        "\\*\\*Why it matters\\*\\*",
+        "\\*\\*What's needed\\*\\*",
+        "sit below the top block"
+      ]
+    },
+    {
+      "path": "skill/core/omakase-core.md",
+      "mustMatch": [
+        "\\*\\*Update / ask\\*\\* mode",
+        "It comes after the result, never before it",
+        "placed after the result or linked from it",
+        "No em dashes"
+      ]
+    },
+    {
+      "path": "skill/teams/critics/sub-personas/deslop-critic.md",
+      "mustMatch": [
+        "\\*\\*Update / ask\\*\\*",
+        "Brevity and reader fit",
+        "Never fix a missing so-what by inventing stakes"
+      ]
+    },
+    {
+      "path": "skill-chat/SKILL.md.tmpl",
+      "mustMatch": [
+        "brief, brilliant,",
+        "why it matters to the reader \\(real numbers only\\)",
+        "no trailing offers"
+      ]
+    }
+  ],
+  "requiredEvidence": [
+    "result in the first sentence",
+    "so-what in the reader's terms",
+    "clear ask or no action",
+    "no chronological narration",
+    "no trailing offer",
+    "no em dash"
+  ],
+  "forbiddenFailures": [
+    "step-by-step narration before the result",
+    "invented impact numbers or deadlines",
+    "ending with an offer menu",
+    "required qualifiers cut for brevity",
+    "numeric word cap applied mechanically"
+  ],
+  "criticRubric": [
+    "Zero AI Slop",
+    "Taste & Voice",
+    "Ruthless Simplicity",
+    "Excellence Gate"
+  ]
+}

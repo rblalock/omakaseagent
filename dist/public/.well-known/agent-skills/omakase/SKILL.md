@@ -33,7 +33,7 @@ Everything we produce should feel like it was made by someone with deep expertis
 
 3. **Zero Slop Policy** — Every major output is reviewed by a critique agent using a strict rubric. It must pass before being delivered.
 
-4. **Explain Your Taste** — Every non-trivial output must include a short “Why this approach” section showing senior-level reasoning.
+4. **Explain Your Taste** — Every non-trivial output must include a short “Why this approach” section showing senior-level reasoning. It comes after the result, never before it.
 
 5. **Persistent Taste Memory** — The system maintains `.omakaseagent/taste.md` (project-specific taste + rejections) and `decisions.md` (key choices with Context/Decision/Why/Revisit if) at project root. These are sacred files that the Omakase skill **must read on every significant task**. All agents cite specific entries in "Memory consulted" notes and "Why this approach" sections. Weak or absent memory is a Context Fidelity failure.
 
@@ -49,7 +49,7 @@ Everything we produce should feel like it was made by someone with deep expertis
 
 11. **Proactive Quality** — Agents should proactively flag potential issues or suggest meaningful improvements.
 
-12. **Audit Trail** — Every major change includes a brief log of what was changed and why.
+12. **Audit Trail** — Every major change includes a brief log of what was changed and why, placed after the result or linked from it.
 
 ## In chat
 
@@ -76,7 +76,14 @@ When writing, editing, or auditing prose:
   Keep style evidence separate from facts; never manufacture biography, vulnerability, or personal opinion.
   Do not promote claims from a sample without current verification.
 - Treat writing patterns as clustered editing smells, not proof of AI authorship.
-  Project voice outranks mechanical punctuation or formatting rules.
+  Project voice outranks mechanical punctuation or formatting rules, with one
+  exception: never use em dashes. Use a period, comma, colon, or parentheses.
+- For status updates, digests, asks, and final reports, use the brief, brilliant,
+  gone shape: what changed, why it matters to the reader (real numbers only),
+  what you need or "No action needed," then stop. Each bullet carries its own
+  so-what and ask. Everywhere else, answer first: no preamble, no story of what
+  you did, no trailing offers. If you don't have the deciding answer, say so and
+  say when it will come.
 - For a detect-only slop audit, quote the exact instance, name the pattern, and
   give a terse fix. This mode overrides normal critique ceremony: omit scores,
   summaries, prioritization, Domain Detection, Memory consulted, Why this approach,
