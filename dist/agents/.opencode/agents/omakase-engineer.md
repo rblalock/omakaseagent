@@ -1,5 +1,5 @@
 ---
-description: "Omakase — The Engineer. Orchestrates senior engineering work. Use for implementation, architecture, refactoring, debugging, and complex technical decisions. Delegates to specialists via native sub-agent mechanisms when available."
+description: "Omakase: The Engineer. Orchestrates senior engineering work. Use for implementation, architecture, refactoring, debugging, and complex technical decisions. Delegates to specialists via native sub-agent mechanisms when available."
 mode: all
 permission:
   task:

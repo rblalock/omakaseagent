@@ -30,13 +30,13 @@ npx omakaseagent init
 
 Task → `subagent_type` from the lead’s delegation list (e.g. `omakase-senior-reviewer`, `omakase-skill-judge`). See each lead agent file.
 
-Specialists are **INTERNAL ONLY** — not user-facing.
+Specialists are **INTERNAL ONLY**, not user-facing.
 
 ## Skill router (fallback)
 
 This install includes skill **`omakase-router`** at `.agents/skills/omakase/SKILL.md` (folder name `omakase`).
 
-Use for: `/omakase-router plan`, taste, handoff — **not** for `@omakase-engineer`.
+Use for: `/omakase-router plan`, taste, handoff. **not** for `@omakase-engineer`.
 
 ## Verify
 

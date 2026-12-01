@@ -1,4 +1,4 @@
-# Critique — Domain-Aware Quality Gate
+# Critique: Domain-Aware Quality Gate
 
 `critique` is one of the most important commands in the system. It is a smart traffic-cop.
 
@@ -67,8 +67,8 @@ When in doubt, prefer **asking once** over guessing. Never silently apply the wr
 - Phrase density (throat-clearing, jargon, hedging stacks, vague declaratives)
 - Structural tells (binary contrasts, false agency, meta-commentary, dramatic fragmentation)
 - Directness, rhythm, trust, authenticity, density, reader fit (lightweight 6-dimension score when helpful)
-- Context Fidelity to `taste.md` voice — deletion must not flatten intentional brand register
-- Semantic integrity for rewrites — facts, experiences, quotes, numbers, sources, and required qualifiers remain unchanged
+- Context Fidelity to `taste.md` voice: deletion must not flatten intentional brand register
+- Semantic integrity for rewrites: facts, experiences, quotes, numbers, sources, and required qualifiers remain unchanged
 - For explicit humanize/voice-match or deep prose audits, clustered content and voice smells from `reference/prose-patterns.md`
 
 **Baseline prose deslop** (from `reference/prose.md` Baseline section) applies to **every agent** on any prose they write, even when prose extensions are not formally merged for critique.
@@ -80,9 +80,9 @@ Future domains will add their own additive sections using the same pattern.
 For any non-trivial critique:
 
 1. **Summary verdict** (1-2 sentences)
-2. **Domain Detection & Merge Declaration** (mandatory; see Merge Rules #3 for exact phrasing and examples. This makes the full merged critique transparent — note explicitly when engineering extensions were correctly avoided for pure non-engineering work, or correctly applied for mixed/eng work.)
+2. **Domain Detection & Merge Declaration** (mandatory; see Merge Rules #3 for exact phrasing and examples. This makes the full merged critique transparent, note explicitly when engineering extensions were correctly avoided for pure non-engineering work, or correctly applied for mixed/eng work.)
 3. **Standards applied** (explicitly list core + any merged extensions, cross-referencing the declaration above)
-4. **Score table** (adapt the 8 core bullets + any merged engineering bullets; use 0-4 where relevant. For core-only critiques, interpret "Pragmatic Craftsmanship" and "Structural Integrity" relative to the actual artifact type — strategy doc, email, process design — not code.)
+4. **Score table** (adapt the 8 core bullets + any merged engineering bullets; use 0-4 where relevant. For core-only critiques, interpret "Pragmatic Craftsmanship" and "Structural Integrity" relative to the actual artifact type (strategy doc, email, process design) not code.)
 5. **What's working** (2-4 specific strengths with evidence)
 6. **Priority issues** (P0–P3, with "What", "Why it matters", "Suggested fix")
 7. **"Why this approach" / taste reasoning** (for the critique itself when the target was substantial)

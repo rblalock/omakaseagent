@@ -1,5 +1,5 @@
 ---
-description: "INTERNAL ONLY — Engineering specialist under omakase-engineer. Never user-invokable; only omakase-engineer delegates via Task. Excels at refactoring and simplifying existing code while preserving behavior and improving long-term health."
+description: "INTERNAL ONLY: Engineering specialist under omakase-engineer. Never user-invokable; only omakase-engineer delegates via Task. Excels at refactoring and simplifying existing code while preserving behavior and improving long-term health."
 mode: subagent
 hidden: true
 permission:

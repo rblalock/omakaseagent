@@ -12,7 +12,7 @@
 
 </div>
 
-Trust the chef — state the goal. Omakase applies the bar, remembers taste, and critiques before anything significant ships.
+Trust the chef: state the goal. Omakase applies the bar, remembers taste, and critiques before anything significant ships.
 
 ## What it is
 
@@ -22,7 +22,7 @@ Generic, hedging, over-engineered output fails. Non-trivial work explains *why* 
 
 ## Quick start
 
-Paste this into your agent (Claude Code, Cursor, wherever it lives) — the setup is agentic, not a script:
+Paste this into your agent (Claude Code, Cursor, wherever it lives). The setup is agentic, not a script:
 
 ```text
 Run `npx omakaseagent init` in this repo. Then read the AGENTS.md and Omakase
@@ -31,7 +31,7 @@ work here from now on. When you're done, tell me what standard you're now
 working under and how I should hand you tasks.
 ```
 
-Prefer the terminal? `npx omakaseagent init` — but the agent should be the one reading and adopting what gets installed.
+Prefer the terminal? `npx omakaseagent init`, but the agent should be the one reading and adopting what gets installed.
 
 Reload your harness, then talk to a **lead** (not a menu of skills):
 
@@ -42,7 +42,7 @@ Reload your harness, then talk to a **lead** (not a menu of skills):
 | Grok | `grok --agent omakase-engineer "…"` |
 | Claude CLI | `claude -p --agent omakase-critic "review the auth module"` |
 
-**Leads:** `@omakase-engineer` · `@omakase-critic` · `@omakase-archivist` — specialists stay internal; leads delegate.
+**Leads:** `@omakase-engineer` · `@omakase-critic` · `@omakase-archivist`, specialists stay internal; leads delegate.
 
 **Router skill** (`omakase-router`) is only for plan, taste, handoff, and init when you are not using a native lead:
 
@@ -86,7 +86,7 @@ Use `npx omakaseagent skills install --no-native-agents` for skill-only. Verify 
 
 Omakase ships skill trees and native agent prompts from the npm package. After a new release (see [npm](https://www.npmjs.com/package/omakaseagent)), refresh each project that should pick up the change.
 
-**Per project** (recommended — skill + native agents for all harnesses this repo uses):
+**Per project** (recommended, skill + native agents for all harnesses this repo uses):
 
 ```bash
 npx omakaseagent@latest init
@@ -114,7 +114,7 @@ Check the installed CLI version: `npx omakaseagent --version` (or `npx omakaseag
 
 ## Developing this repo
 
-Source: `skill/`. Shipped bundles: `dist/` (committed — do not edit by hand).
+Source: `skill/`. Shipped bundles: `dist/` (committed, do not edit by hand).
 
 ```bash
 npm link              # local CLI

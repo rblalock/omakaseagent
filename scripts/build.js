@@ -150,8 +150,8 @@ function adaptHermesSkillBundle(skillDir) {
   // Prefer Hermes lead skills over Cursor/Claude @agent redirects.
   if (!text.includes('## Hermes Agent')) {
     text = text.replace(
-      '## Native agents (primary — use when installed)',
-      `## Hermes Agent\n\nOn Hermes, load skills \`omakase\`, \`omakase-engineer\`, \`omakase-critic\`, or \`omakase-archivist\`.\nSee \`reference/hermes.md\`. Delegate specialists with Hermes \`delegate_task\` (not Cursor Task).\n\n## Native agents (primary — use when installed)`
+      '## Native agents (primary: use when installed)',
+      `## Hermes Agent\n\nOn Hermes, load skills \`omakase\`, \`omakase-engineer\`, \`omakase-critic\`, or \`omakase-archivist\`.\nSee \`reference/hermes.md\`. Delegate specialists with Hermes \`delegate_task\` (not Cursor Task).\n\n## Native agents (primary: use when installed)`
     );
   }
   fs.writeFileSync(skillMd, text);
@@ -217,7 +217,7 @@ You are the Omakase **team lead** \`${lead.id}\`. Full charter lives in the \`om
 
 ## Setup (mandatory)
 
-1. \`skill_view(name='omakase')\` — router + laws overview
+1. \`skill_view(name='omakase')\`: router + laws overview
 2. Load core standard:
    - \`skill_view(name='omakase', file_path='OMAKASE-RULES.md')\`
    - \`skill_view(name='omakase', file_path='OMAKASE-CRITIQUE.md')\`

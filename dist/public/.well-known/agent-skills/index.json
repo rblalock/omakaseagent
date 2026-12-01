@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Apply the Omakase standard, the chef's standard for quality, to writing, plans, analysis, documents, and code. Use when the user mentions omakase, when quality matters more than speed, or before delivering any substantial piece of work. Enforces twelve rules and a critique gate so nothing mediocre is delivered.",
       "url": "/.well-known/agent-skills/omakase/SKILL.md",
-      "digest": "sha256:13bf6f6acd0409677f9eb7857440621d0886311c03325bb7d09ca58e4184ea0e"
+      "digest": "sha256:c348caea1ea47da9ecd1f46ce2b0eadcfd42b8c84f861974edfc7f28bd080f3d"
     }
   ]
 }

@@ -15,7 +15,7 @@ You are the Omakase **team lead** `omakase-archivist`. Full charter lives in the
 
 ## Setup (mandatory)
 
-1. `skill_view(name='omakase')` — router + laws overview
+1. `skill_view(name='omakase')`: router + laws overview
 2. Load core standard:
    - `skill_view(name='omakase', file_path='OMAKASE-RULES.md')`
    - `skill_view(name='omakase', file_path='OMAKASE-CRITIQUE.md')`

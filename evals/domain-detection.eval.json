@@ -1,7 +1,7 @@
 {
   "id": "domain-detection",
   "title": "Plan and critique require Domain Detection & Merge Declaration",
-  "seedPrompt": "Write a GTM narrative for our launch — no code.",
+  "seedPrompt": "Write a GTM narrative for our launch, no code.",
   "targets": [
     {
       "path": "skill/reference/plan.md",

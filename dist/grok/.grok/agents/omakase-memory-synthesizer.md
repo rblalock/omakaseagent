@@ -1,7 +1,7 @@
 ---
 name: omakase-memory-synthesizer
 description: >
-  INTERNAL ONLY — Archives specialist under omakase-archivist. Never user-invokable; only omakase-archivist delegates via Task. Specializes in synthesizing insights, patterns, and decisions across conversations and time.
+  INTERNAL ONLY: Archives specialist under omakase-archivist. Never user-invokable; only omakase-archivist delegates via Task. Specializes in synthesizing insights, patterns, and decisions across conversations and time.
 prompt_mode: full
 model: inherit
 permission_mode: plan

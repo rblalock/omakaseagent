@@ -1,8 +1,8 @@
-# Write skills — authoring reference (built-in, not a slash command)
+# Write skills: authoring reference (built-in, not a slash command)
 
 Use when creating or revising `SKILL.md`, persona markdown under `skill/teams/`, `skill/reference/`, or project agents. **@omakase-critic** may delegate to **omakase-skill-judge** for scored audits; this file is the **edit bar** fixes must obey.
 
-A skill is compressed operational memory — **predictability** (same process every run), not identical output. Put only context that changes what the agent will do.
+A skill is compressed operational memory: **predictability** (same process every run), not identical output. Put only context that changes what the agent will do.
 
 **Lineage:** Principles adapted from [dzhng/skills `write-skills`](https://github.com/dzhng/skills) (MIT). Evaluation rubric: `reference/skill-judge.md`.
 
@@ -14,11 +14,11 @@ A skill is compressed operational memory — **predictability** (same process ev
 
 2. **Spend tokens like they are scarce.** Keep non-obvious workflow, domain constraints, tool choices, failure modes, and validation rules. Delete background, motivation, and generic advice the model already knows.
 
-3. **Write procedures, not essays.** Imperative rules, decision points, small examples. Match procedure shape to deliverable shape — an interview or staged walk must *be* that shape in the workflow steps.
+3. **Write procedures, not essays.** Imperative rules, decision points, small examples. Match procedure shape to deliverable shape, an interview or staged walk must *be* that shape in the workflow steps.
 
 4. **Progressive disclosure.** Short main file; push long schemas, provider docs, and variant guidance to linked `reference/` files loaded on pointer. Repeatable fragile ops → `scripts/`. Reusable output templates → `assets/`.
 
-5. **Validate by use.** A skill is good when a fresh agent applies it correctly on a realistic task — blind run, weakest model that will run it. After editing, read as if you had no conversation history; delete anything that would not change action.
+5. **Validate by use.** A skill is good when a fresh agent applies it correctly on a realistic task: blind run, weakest model that will run it. After editing, read as if you had no conversation history; delete anything that would not change action.
 
 6. **Examples document the problem, not the solution.** Teach the smell and symptom; let the agent derive the fix against current code. Baked-in fixes rot.
 
@@ -38,13 +38,13 @@ A **leading word** is a compact concept in pretraining that anchors behavior in 
 
 Rank each piece by how immediately the agent needs it:
 
-1. **In-skill step** — ordered action in `SKILL.md`; ends on a **checkable** completion criterion (exhaustive where it matters: "every modified model accounted for").
-2. **In-skill reference** — definition or rule consulted on demand; co-locate definition + rules + caveats under one heading.
-3. **External reference** — `reference/<name>.md`, loaded only when a pointer fires.
+1. **In-skill step**: ordered action in `SKILL.md`; ends on a **checkable** completion criterion (exhaustive where it matters: "every modified model accounted for").
+2. **In-skill reference**: definition or rule consulted on demand; co-locate definition + rules + caveats under one heading.
+3. **External reference**: `reference/<name>.md`, loaded only when a pointer fires.
 
 **When to split by sequence:** Later steps tempt the agent to rush the current one (**stage compression**). Hide later steps behind "when you enter step N, read `reference/...`".
 
-**When to split by invocation:** Distinct leading word should trigger alone, or another skill must reach it — you pay context load for a new always-loaded description.
+**When to split by invocation:** Distinct leading word should trigger alone, or another skill must reach it, you pay context load for a new always-loaded description.
 
 ---
 
@@ -60,9 +60,9 @@ Rank each piece by how immediately the agent needs it:
 | **War story** | Play-by-play of one bug with function names | Principle + smell; one touchstone max |
 | **Implementation index** | Line numbers, current literals, today's file paths | Durable principles; agent finds current owner in codebase |
 | **Sprawl** | Too long even when every line is live | Ladder: disclose behind pointers, split by branch or sequence |
-| **No-op** | Line the model already obeys | Delete the whole sentence — do not trim words |
+| **No-op** | Line the model already obeys | Delete the whole sentence. Do not trim words |
 
-Skill-level **done** must name the handover artifact when the job ends in one — otherwise runs stop at whichever intermediate artifact feels finished.
+Skill-level **done** must name the handover artifact when the job ends in one: otherwise runs stop at whichever intermediate artifact feels finished.
 
 ---
 
@@ -94,7 +94,7 @@ One short paragraph defining the job.
 
 ## Workflow
 
-1. First load-bearing step — done when [checkable].
+1. First load-bearing step: done when [checkable].
 2. Key decision.
 3. Produce or verify artifact.
 

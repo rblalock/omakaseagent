@@ -1,5 +1,5 @@
 ---
-description: "INTERNAL ONLY — Archives specialist under omakase-archivist. Never user-invokable; only omakase-archivist delegates via Task. Specializes in synthesizing insights, patterns, and decisions across conversations and time."
+description: "INTERNAL ONLY: Archives specialist under omakase-archivist. Never user-invokable; only omakase-archivist delegates via Task. Specializes in synthesizing insights, patterns, and decisions across conversations and time."
 mode: subagent
 hidden: true
 permission:

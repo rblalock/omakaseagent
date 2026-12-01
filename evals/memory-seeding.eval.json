@@ -1,6 +1,6 @@
 {
   "id": "memory-seeding",
-  "title": "First-task memory seeding — concrete, task-derived entries",
+  "title": "First-task memory seeding, concrete, task-derived entries",
   "seedPrompt": "Implement a debounce utility in a fresh repo with no .omakaseagent/ yet.",
   "targets": [
     {

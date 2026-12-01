@@ -1,4 +1,4 @@
-# Skill Judge — SKILL.md evaluation rubric
+# Skill Judge: SKILL.md evaluation rubric
 
 Use this reference when auditing agent skills, `SKILL.md` packages, persona markdown, or third-party imports before they merge into Omakase. This complements the Omakase Critique Rubric for code and artifacts; it does not replace it.
 
@@ -13,16 +13,16 @@ Use this reference when auditing agent skills, `SKILL.md` packages, persona mark
 
 ## Evaluation protocol
 
-**Fixes obey `reference/write-skills.md`** — leading words, failure-mode diagnosis, edit pass. Map each critical issue to a named failure mode when applicable.
+**Fixes obey `reference/write-skills.md`**: leading words, failure-mode diagnosis, edit pass. Map each critical issue to a named failure mode when applicable.
 
 1. **Knowledge delta scan (first pass).** For each major section, tag:
-   - **[E] Expert** — the model/harness genuinely benefits; keep
-   - **[A] Activation** — known material, but a brief reminder helps activation; keep if short
-   - **[R] Redundant** — tutorial filler the model already knows; delete or compress
-2. **Structure check** — frontmatter validity, description quality, line count, progressive disclosure, reference files that actually load
-3. **Score eight dimensions** — evidence per dimension, not vibes
-4. **Grade** — total out of 120; assign A–F
-5. **Report** — required output shape below; run Omakase Internal Critique Pass on the report itself
+   - **[E] Expert**: the model/harness genuinely benefits; keep
+   - **[A] Activation**: known material, but a brief reminder helps activation; keep if short
+   - **[R] Redundant**: tutorial filler the model already knows; delete or compress
+2. **Structure check**: frontmatter validity, description quality, line count, progressive disclosure, reference files that actually load
+3. **Score eight dimensions**: evidence per dimension, not vibes
+4. **Grade**: total out of 120; assign A–F
+5. **Report**: required output shape below; run Omakase Internal Critique Pass on the report itself
 
 ## Eight dimensions (120 points)
 
@@ -67,32 +67,32 @@ Wrong pattern for the job is a D7 failure even if prose is polished.
 
 Align names with `reference/write-skills.md` where they overlap.
 
-1. **Tutorial** — explains basics the model already knows  
-2. **Dump** — everything in one 800+ line file  
-3. **Orphan references** — linked files never reached in workflow  
-4. **Checkbox procedure** — steps without thinking frameworks  
-5. **Vague warning** — "be careful" without invariant or example  
-6. **Invisible skill** — strong body, weak `description` (activation fails)  
-7. **Wrong location** — trigger guidance only in body, not description  
-8. **Over-engineered package** — auxiliary files without load path  
-9. **Freedom mismatch** — rigid scripts for creative work, or loose prose for fragile ops  
-10. **Premature completion** — step ends before checkable done  
-11. **Embargo** — withholds findings to honor step order  
-12. **Lucky pass** — relies on user volunteering unprompted context  
-13. **War story** — one-bug play-by-play instead of transferable smell  
-14. **Implementation index** — line numbers and literals that rot  
-15. **Sediment** — stale layers never pruned  
-16. **No-op** — sentences the model already obeys  
-17. **Stage compression** — later steps completed without opening their reference
+1. **Tutorial**: explains basics the model already knows  
+2. **Dump**: everything in one 800+ line file  
+3. **Orphan references**: linked files never reached in workflow  
+4. **Checkbox procedure**: steps without thinking frameworks  
+5. **Vague warning**: "be careful" without invariant or example  
+6. **Invisible skill**: strong body, weak `description` (activation fails)  
+7. **Wrong location**: trigger guidance only in body, not description  
+8. **Over-engineered package**: auxiliary files without load path  
+9. **Freedom mismatch**: rigid scripts for creative work, or loose prose for fragile ops  
+10. **Premature completion**: step ends before checkable done  
+11. **Embargo**: withholds findings to honor step order  
+12. **Lucky pass**: relies on user volunteering unprompted context  
+13. **War story**: one-bug play-by-play instead of transferable smell  
+14. **Implementation index**: line numbers and literals that rot  
+15. **Sediment**: stale layers never pruned  
+16. **No-op**: sentences the model already obeys  
+17. **Stage compression**: later steps completed without opening their reference
 
 ## Omakase alignment checks
 
 In addition to the 120-point rubric, note pass/fail on:
 
-- **Zero slop** — generic AI voice, filler, engagement bait
-- **Expert-only default** — no menu of 18 shallow skills when one lead + delegation would do
-- **Native agent fit** — if this is a persona: correct `description`, lead-only specialists, no user-facing duplicate of a lead
-- **Memory contract** — significant skills mention when to read/update `.omakaseagent/` if project-scoped
+- **Zero slop**: generic AI voice, filler, engagement bait
+- **Expert-only default**: no menu of 18 shallow skills when one lead + delegation would do
+- **Native agent fit**: if this is a persona: correct `description`, lead-only specialists, no user-facing duplicate of a lead
+- **Memory contract**: significant skills mention when to read/update `.omakaseagent/` if project-scoped
 
 ## Required report shape
 

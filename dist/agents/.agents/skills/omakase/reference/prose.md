@@ -1,4 +1,4 @@
-# Prose — Anti-Slop for Writing
+# Prose: Anti-Slop for Writing
 
 Use this reference whenever an artifact is primarily **prose**: emails, docs, strategy briefs, GTM copy, READMEs, handoffs, memory entries, agent responses to humans, and user-facing strings.
 
@@ -6,7 +6,7 @@ Use this reference whenever an artifact is primarily **prose**: emails, docs, st
 
 ## Who applies this (non-negotiable)
 
-**Every Omakase agent** applies at least the **Baseline** below on any prose it writes or edits — not only Critics.
+**Every Omakase agent** applies at least the **Baseline** below on any prose it writes or edits, not only Critics.
 
 | Agent / surface | How |
 |---------------|-----|
@@ -16,11 +16,11 @@ Use this reference whenever an artifact is primarily **prose**: emails, docs, st
 | **@omakase-archivist** + Memory Synthesizer | Full extensions on taste/decisions/synthesis (high signal, no synthetic voice) |
 | **Router** (`plan`, `critique`, smart chef) | Merge prose extensions per detection rules in `reference/critique.md` and `reference/plan.md` |
 
-Critique and dedicated deslop passes use the **full extensions**. Implementation agents apply baseline **while typing** — same spirit as pervasive code deslop in `reference/engineering.md`.
+Critique and dedicated deslop passes use the **full extensions**. Implementation agents apply baseline **while typing**, same spirit as pervasive code deslop in `reference/engineering.md`.
 
 ## When to merge (critique / plan)
 
-**Strong prose signals** — merge these extensions additively (do **not** merge engineering extensions unless code/architecture is also in scope):
+**Strong prose signals**: merge these extensions additively (do **not** merge engineering extensions unless code/architecture is also in scope):
 
 - "edit this draft", "remove AI voice", "humanize", "review this email/doc/post"
 - Product strategy, GTM, positioning, messaging, voice and tone, exec brief, one-pager
@@ -31,21 +31,21 @@ Critique and dedicated deslop passes use the **full extensions**. Implementation
 
 **Engineering-only** (code review, refactor): do **not** merge prose extensions as the primary lens; still apply baseline to any prose in the deliverable (commit message, PR description, comments).
 
-## Modes — choose the lightest one that works
+## Modes: choose the lightest one that works
 
-**Baseline** — all agents, all prose. Apply the rules below without turning ordinary responses into editing projects.
+**Baseline**: all agents, all prose. Apply the rules below without turning ordinary responses into editing projects.
 
-**Update / ask** — status updates, digests, asks for a decision or resource, final reports, and the top block of a handoff. Apply Baseline plus the Brief, brilliant, gone method below.
+**Update / ask**: status updates, digests, asks for a decision or resource, final reports, and the top block of a handoff. Apply Baseline plus the Brief, brilliant, gone method below.
 
-**Prose deslop** — explicit writing review or prose-heavy authoring. Apply the full extensions in this file. Prefer surgical edits over wholesale rewrites.
+**Prose deslop**: explicit writing review or prose-heavy authoring. Apply the full extensions in this file. Prefer surgical edits over wholesale rewrites.
 
-**Detect only** — when the user asks whether prose reads as AI slop or requests pattern findings without a rewrite. For each finding, quote the exact instance, name the observed pattern, and give a terse fix. This narrow mode overrides normal critique ceremony: omit scores, summaries, prioritization, Domain Detection, Memory consulted, Why this approach, and rewrites. Do not announce the audit, narrate delegation, restate the artifact, or add a report title. Retain only the required Internal Critique Pass. If no supported pattern appears, output exactly `No supported slop patterns found.`, then a one-sentence `Internal Critique Pass:`; output nothing else. Do not infer or claim AI authorship; these are editing smells, not provenance evidence.
+**Detect only**: when the user asks whether prose reads as AI slop or requests pattern findings without a rewrite. For each finding, quote the exact instance, name the observed pattern, and give a terse fix. This narrow mode overrides normal critique ceremony: omit scores, summaries, prioritization, Domain Detection, Memory consulted, Why this approach, and rewrites. Do not announce the audit, narrate delegation, restate the artifact, or add a report title. Retain only the required Internal Critique Pass. If no supported pattern appears, output exactly `No supported slop patterns found.`, then a one-sentence `Internal Critique Pass:`; output nothing else. Do not infer or claim AI authorship; these are editing smells, not provenance evidence.
 
-**Voice match** — only when the user explicitly asks to "humanize," match an author or brand, or supplies a writing sample for that purpose. Apply the full extensions plus `reference/prose-patterns.md`. Voice match changes expression, not biography or facts.
+**Voice match**: only when the user explicitly asks to "humanize," match an author or brand, or supplies a writing sample for that purpose. Apply the full extensions plus `reference/prose-patterns.md`. Voice match changes expression, not biography or facts.
 
-**Technical clarity** — the foundation for simple technical talk. Use one stable term per concept, one action per instruction, direct verbs, named actors, and conditions before commands. Use the shortest response that preserves the technical meaning; do not expand a simple question into an unsolicited tutorial.
+**Technical clarity**: the foundation for simple technical talk. Use one stable term per concept, one action per instruction, direct verbs, named actors, and conditions before commands. Use the shortest response that preserves the technical meaning; do not expand a simple question into an unsolicited tutorial.
 
-**STE-inspired technical clarity** — the default for simple technical talk unless the user explicitly asks not to use ASD-STE100 guidance. Apply Technical clarity and adhere to **ASD-STE100 Simplified Technical English as far as practical** while preserving required technical meaning and project terminology. Treat the result as **STE-inspired**, not formally ASD-STE100 compliant, unless the complete applicable standard, controlled dictionary, and project terminology have been validated.
+**STE-inspired technical clarity**: the default for simple technical talk unless the user explicitly asks not to use ASD-STE100 guidance. Apply Technical clarity and adhere to **ASD-STE100 Simplified Technical English as far as practical** while preserving required technical meaning and project terminology. Treat the result as **STE-inspired**, not formally ASD-STE100 compliant, unless the complete applicable standard, controlled dictionary, and project terminology have been validated.
 
 For a deep editorial audit where clustered writing patterns are the main risk, load `reference/prose-patterns.md` even if voice matching is not requested. Do not load that catalog for routine Baseline work.
 
@@ -56,9 +56,9 @@ Before shipping prose:
 1. **State the point.** No throat-clearing ("Here's the thing", "Let me be clear", "It's worth noting").
 2. **Name actors and specifics.** No false agency ("the decision emerges") or vague declaratives ("the implications are significant").
 3. **Active voice by default.** Find who did what; passive only when the actor truly does not matter.
-4. **Respect `taste.md`.** Brand voice wins over generic "directness" — terse chef register vs warmer customer email is a Context Fidelity choice, not slop.
+4. **Respect `taste.md`.** Brand voice wins over generic "directness": terse chef register vs warmer customer email is a Context Fidelity choice, not slop.
 5. **Cut performative AI voice.** Hedging stacks, business jargon filler, meta-commentary about the document's own structure, engagement bait.
-6. **Earned personality is not slop.** Project-native metaphor, justified first person, and sharp opinions are allowed when `taste.md` or the brief calls for them — distinguish from synthetic enthusiasm.
+6. **Earned personality is not slop.** Project-native metaphor, justified first person, and sharp opinions are allowed when `taste.md` or the brief calls for them, as long as they are distinct from synthetic enthusiasm.
 7. **Preserve semantic integrity.** Do not add facts, lived experience, opinions, quotes, numbers, sources, or certainty that the author did not provide.
 8. **Answer first.** The first sentence is the answer, result, or ask. No preamble that announces the work ("Checking now", "Great question", "Here's what I found").
 9. **Report results, not the journey.** Do not narrate what you did in order. Say what changed or what you found; the steps go below the point, in a log, or nowhere.
@@ -130,7 +130,7 @@ The brilliant version adds the wider payoff (on-time launch, a global marketing 
 Before: "I started by reading the repo, then ran the test suite, which surfaced two failures. I looked into the first one and found a stale fixture, then fixed the second, an off-by-one in pagination. After that I reran everything and all 214 tests pass. Let me know if you want me to look at anything else!"
 After: "Both failing tests are fixed (a stale fixture and an off-by-one in pagination), and all 214 tests pass. This unblocks the release branch. No action needed unless you want to review the diff before merge."
 
-## Semantic lock — all rewrites
+## Semantic lock: all rewrites
 
 Before rewriting, privately account for the source's:
 
@@ -142,7 +142,7 @@ After rewriting, compare the final artifact against that ledger. Reordering, com
 
 Preserve meaning, not accidental shape. Do not keep the same paragraph count or headings when the original structure is itself the slop, unless the user asked to preserve formatting.
 
-## Voice match — authored, not manufactured
+## Voice match: authored, not manufactured
 
 Semantic integrity and required safety constraints govern every choice. For **style**, use evidence in this order:
 
@@ -167,7 +167,7 @@ For recurring publishing, check recent work before drafting: hooks, claims, anec
 
 For explicit humanizing, voice matching, or a deep pattern audit, also load `reference/prose-patterns.md`. Treat isolated hits as weak evidence; edit clustered patterns and actual prose failures.
 
-### Phrase patterns — remove or replace
+### Phrase patterns: remove or replace
 
 **Throat-clearing:** "Here's what/this/that…", "The uncomfortable truth is", "It turns out", "Let me be clear", "The truth is,", "Can we talk about", "In order to…", "It is important to note that…"
 
@@ -183,7 +183,7 @@ For explicit humanizing, voice matching, or a deep pattern audit, also load `ref
 
 **Vague declaratives** (replace with the specific thing): "The reasons are structural", "The stakes are high", "The implications are significant"
 
-### Structural patterns — break or rewrite
+### Structural patterns: break or rewrite
 
 | Pattern | Problem | Fix |
 |---------|---------|-----|
@@ -221,13 +221,13 @@ For explicit humanizing, voice matching, or a deep pattern audit, also load `ref
 
 When merged, additionally evaluate:
 
-- **Phrase density** — How many banned/opening/jargon patterns per screen?
-- **Structural tells** — Binary contrasts, false agency, meta-commentary, dramatic fragmentation?
-- **Directness** — Statements vs announcements?
-- **Rhythm** — Varied vs metronomic?
-- **Trust** — Respects reader intelligence without hand-holding?
-- **Density** — Anything cuttable without losing necessary precision?
-- **Reader fit** — Point first, so-what in the reader's terms, clear ask or "no action", nothing after the point lands?
+- **Phrase density**: How many banned/opening/jargon patterns per screen?
+- **Structural tells**: Binary contrasts, false agency, meta-commentary, dramatic fragmentation?
+- **Directness**: Statements vs announcements?
+- **Rhythm**: Varied vs metronomic?
+- **Trust**: Respects reader intelligence without hand-holding?
+- **Density**: Anything cuttable without losing necessary precision?
+- **Reader fit**: Point first, so-what in the reader's terms, clear ask or "no action", nothing after the point lands?
 
 Optional lightweight score (1 to 10 each, revise if total &lt; 42/60): Directness, Rhythm, Trust, Authenticity, Density, Reader fit. Map failures to **Zero AI Slop** and **Taste & Voice** in the core rubric.
 
@@ -261,7 +261,7 @@ Optional lightweight score (1 to 10 each, revise if total &lt; 42/60): Directnes
 - Do not flatten intentional brand voice documented in `taste.md` or `PRODUCT.md`.
 - Do not confuse **authored texture** (supported opinion, asides, first person, uneven rhythm) with **slop** (performative enthusiasm, fake intimacy). Preserve real texture; never manufacture it.
 - Do not normalize punctuation, heading case, emoji, typography, or hyphenation against a documented house style. The em dash ban is the one exception.
-- If unsure whether a phrase is slop vs required precision, escalate to The Critic or cite the open question — do not guess.
+- If unsure whether a phrase is slop vs required precision, escalate to The Critic or cite the open question. Do not guess.
 
 ## Relationship to engineering deslop
 
