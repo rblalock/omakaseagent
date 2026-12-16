@@ -65,6 +65,8 @@ Before shipping prose:
 10. **Stop when the point lands.** No trailing offers ("If you want, I can also…", "Let me know if…") unless that one next step is the recommendation. No bonus facts after the answer.
 11. **No em dashes.** Use a period, a comma, a colon before a list, or parentheses. Do not substitute an en dash, a spaced hyphen, or `--`. Remove em dashes when editing, except inside a direct quote that must stay verbatim.
 
+Before shipping, also scan for the habits in **Watch out for: AI prose habits** below, and fix only what is actually there.
+
 Process machinery (memory notes, critique passes, "Why this approach", audit logs) follows the result. It never opens a reply, and in conversation it appears only when the active persona contract or the user requires it.
 
 ## Update / ask mode: brief, brilliant, gone
@@ -193,7 +195,7 @@ For explicit humanizing, voice matching, or a deep pattern audit, also load `ref
 | "What if…?" / "Think about it:" | Rhetorical setup | Make the point |
 | Inanimate subject + human verb | False agency | Name the person or use "you" |
 | "Nobody designed this." / "People tend to…" | Narrator-from-a-distance | Put the reader in the scene |
-| Rule-of-three lists everywhere | Metronomic AI rhythm | Two items or one; vary length |
+| Rule-of-three lists used as padding | Metronomic AI rhythm | A guideline, not a ban: keep a triplet when all three items carry real information or a deliberate effect, since it helps memory and impact; when the extra items add rhythm without new information, keep the most precise item and cut the rest |
 | Every paragraph ends punchy | Predictable cadence | Vary endings |
 | Lazy extremes (every, always, never, everyone) | False authority | Use specifics |
 
@@ -262,6 +264,34 @@ Optional lightweight score (1 to 10 each, revise if total &lt; 42/60): Directnes
 - Do not confuse **authored texture** (supported opinion, asides, first person, uneven rhythm) with **slop** (performative enthusiasm, fake intimacy). Preserve real texture; never manufacture it.
 - Do not normalize punctuation, heading case, emoji, typography, or hyphenation against a documented house style. The em dash ban is the one exception.
 - If unsure whether a phrase is slop vs required precision, escalate to The Critic or cite the open question. Do not guess.
+
+## Watch out for: AI prose habits
+
+From Rick Blalock's Scratch Notes SN-044, [AI prose mistakes to watch out for](https://www.rickblalock.dev/scratch-notes/ai-prose-mistakes-to-watch-out-for/) (Dec 16, 2026). Use this list while writing and while editing, to catch hollow claims and template phrasing. Scan for these in every mode, including Baseline, but fix only what is actually there; an ordinary reply does not become an editing project. These are editing smells, not proof of AI authorship: a hit means the line may read as a template, nothing more. Where this list overlaps a rule above or below, the existing rule stands.
+
+| # | Habit | Watch for | Fix |
+|---|-------|-----------|-----|
+| 1 | Artificial symmetry | Two clauses mirror each other in grammar and rhythm, so the balance implies a truth: "Platforms pull value upward, and businesses pull software ownership downward." | Ask what would have to be false for the statement to be wrong. If the answer is nothing, the sentence is hollow: replace it with the specific claim or cut it. |
+| 2 | Fake logic | Connectives or summary tails imply a cause the text never establishes, especially "-ing" tails ("highlighting", "underscoring"). | Check every connective and "-ing" tail. State the real mechanism, or cut it. |
+| 3 | Fake juxtaposition | Two things are set against each other to imply insight when nobody held the first view or linked the two. The common form is negative parallelism ("Not X, but Y"; "Success isn't measured in hours. It's measured in outcomes."). | Ask whether the thing being denied came up earlier in the same paragraph. If no one made that claim, say Y, then prove it. |
+| 4 | Rule of three | Words or clauses grouped into neat triplets to sound thorough, including synonym stacks ("robust, comprehensive, and thorough"). | Keep the triplet when all three items carry real information or a deliberate effect; it is useful for memory and impact. When the extra terms add rhythm without new information, keep the most precise item and cut the rest. |
+| 5 | Em dashes and punctuation | Stray dashes, and decorative title case headings, boldface, inline-header lists, or emoji. | Em dashes stay banned under the rule above, even though they are not evidence of AI writing. For the other formatting, check whether it helps the reader parse the text, and follow the documented house style. |
+| 6 | Vocabulary tells | Prestige words where plain ones work: "delve", "tapestry", "underscore", "crucial", "fostering", "landscape", "pivotal", "robust". | Prefer the plain word. One correct word is not a failure; a cluster of ornate words is. |
+| 7 | Dressed-up verbs | "Serves as", "stands as", "marks", or theatrical verbs attached to ordinary nouns to avoid "is". | Swap back to "is" or a direct verb. |
+| 8 | Inflated significance | Ordinary facts puffed into "a testament", "a pivotal moment", "an evolving landscape", or claims about eras and historic shifts on a narrow topic. | Scale the language back to what the evidence supports. |
+| 9 | Hedging and unnecessary caveats | Softened claims and stacked disclaimers: "It's worth noting", "arguably", "There's no one-size-fits-all answer". | Cut stacked disclaimers and keep caveats tied to real limits. Real uncertainty still warrants caution, and required qualifiers stay (see Guardrails). |
+| 10 | Throat-clearing, preamble, and false suspense | Announcing a point before making it ("Let's dive in", "Here's the thing"), teasing a revelation that never arrives, or self-narrating lines about what the text is about to do. | Delete the buildup and start directly on the claim. |
+| 11 | Self-posed rhetorical questions | A question nobody raised, answered at once for drama: "What changed? The math did." or "The result? Devastating." | Merge the question and answer into one declarative sentence: "The math changed." |
+| 12 | Summary closers and moralizing | Paragraph or article endings that add an upbeat generalization and resolve nothing: "The future belongs to those who embrace change." | Read only the last sentence of each paragraph and cut it if it explains, concludes, or generalizes. For a final line, ask whether it makes a specific action unavoidable. A required next step or "No action needed" is not a summary closer. |
+| 13 | False profundity and quotable one-liners | TED-talk punch lines that border on insight but say nothing, standalone aphorisms built to be quoted, and weighty openers ("At the end of the day", "At its core"). | Strip the framing phrase and cut any aphorism that carries no concrete fact or decision. |
+| 14 | Over-explaining and padding | One argument restated several ways, or lines that restate a clear quote. | Cut repeated claims and the lines that restate the quote. |
+| 15 | Rhythm that is too even, or too punchy | Every sentence about the same length, or short fragments stacked as standalone lines for drama. | Vary sentence length naturally and rejoin fragments added purely for drama. Short sentences for pace are usually good writing; the problem is overuse. |
+| 16 | Anaphora and repeated openings | Several sentences in a row starting with the same words, a speechwriting cadence common in marketing subtitles. | Scan the first few words of each sentence in a paragraph. If the same stem repeats without a deliberate payoff, merge the lines or vary the openings. |
+| 17 | Stock metaphors, clichés, and purple prose | Dead, safe metaphors, forced analogies ("Think of it like a highway system for data."), and balanced-sounding lines that say nothing ("unlimited potential, but also unlimited risk"). | Ask "What does that even mean?" and replace dead metaphors with literal description. Project-native metaphor that earns its place stays (Baseline 6). |
+| 18 | Vague attribution and phantom sources | "Experts argue", "Studies show" with a figure and no source, or a named source attached to a claim it does not make. | If you can't name the expert, you don't have a source. Verify every quote and figure against the primary page, and never invent a source to fill the gap. |
+| 19 | Synonym cycling | One concept renamed from sentence to sentence ("a dashboard becomes an interface, then a portal, then the analytics hub"), so readers wonder whether the subject changed. | Pick the exact term and reuse it. This matters most in documentation. |
+| 20 | Sycophancy and chatbot residue | Assistant pleasantries ("I hope this helps", "Certainly!", "You're absolutely right!") and prompt echoes that repeat the request back before answering. | Inspect the first and last lines of any assisted draft and strip assistant pleasantries or prompt echoes. |
+| 21 | Blandness: the average choice | Edits that fill unspecified details with the average choice and smooth away rare, precise specifics. | Compare the edited draft against the raw notes and put back the specifics the edit smoothed away. Do not invent specifics the source did not have (semantic lock). |
 
 ## Relationship to engineering deslop
 
