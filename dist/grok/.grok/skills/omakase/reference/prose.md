@@ -195,7 +195,7 @@ For explicit humanizing, voice matching, or a deep pattern audit, also load `ref
 | "What if…?" / "Think about it:" | Rhetorical setup | Make the point |
 | Inanimate subject + human verb | False agency | Name the person or use "you" |
 | "Nobody designed this." / "People tend to…" | Narrator-from-a-distance | Put the reader in the scene |
-| Rule-of-three lists everywhere | Metronomic AI rhythm | Two items or one; vary length |
+| Rule-of-three lists used as padding | Metronomic AI rhythm | A guideline, not a ban: keep a triplet when all three items carry real information or a deliberate effect, since it helps memory and impact; when the extra items add rhythm without new information, keep the most precise item and cut the rest |
 | Every paragraph ends punchy | Predictable cadence | Vary endings |
 | Lazy extremes (every, always, never, everyone) | False authority | Use specifics |
 
